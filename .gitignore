@@ -1,0 +1,17 @@
+# Python Gereksizleri
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Model Dosyaları (Eğer çok büyükse GitHub kabul etmez, ama şimdilik kalsın)
+# model/*.pkl 
+
+# Node.js / Frontend Gereksizleri
+node_modules/
+dist/
+.DS_Store
+.vscode/
+frontend/dist/
+frontend/node_modules/
